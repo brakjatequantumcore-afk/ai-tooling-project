@@ -1,0 +1,7 @@
+fastapi
+openai
+faiss-cpu
+uvicorn
+python-dotenv
+streamlit
+pytest
